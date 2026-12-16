@@ -121,9 +121,11 @@
   }
 
   /**
-   * Initiate Pure Counter
+   * Initiate Pure Counter (only when the library is loaded)
    */
-  new PureCounter();
+  if (typeof PureCounter !== 'undefined') {
+    new PureCounter();
+  }
 
   /**
    * Animate the skills items on reveal
@@ -162,11 +164,13 @@
   window.addEventListener("load", initSwiper);
 
   /**
-   * Initiate glightbox
+   * Initiate glightbox (only when the library is loaded)
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  if (typeof GLightbox !== 'undefined') {
+    const glightbox = GLightbox({
+      selector: '.glightbox'
+    });
+  }
 
   /**
    * Init isotope layout and filters

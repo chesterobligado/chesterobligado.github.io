@@ -5,31 +5,37 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Portfolio - Chester Obligado</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="description" content="Portfolio of Chester Obligado - web and graphic designer, developer and educator based in Metro Manila, Philippines.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio - Chester Obligado">
+  <meta property="og:description" content="Web and graphic design projects - websites, packaging and branding.">
+  <meta property="og:image" content="assets/img/portfolio/PLCC.jpg">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <!-- Fonts (self-hosted) -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
 
 </head>
 
 <body class="portfolio-page">
+
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
@@ -38,19 +44,19 @@
         <h1 class="sitename">Chester Obligado</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Portfolio</a></li>
+          <li><a href="index.html" class="active">Portfolio</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list" role="button" tabindex="0" aria-label="Toggle navigation menu"></i>
       </nav>
 
     </div>
   </header>
 
-  <main class="main">
+  <main class="main" id="main">
 
     <!-- Page Title -->
     <div class="page-title" data-aos="fade">
@@ -58,6 +64,7 @@
         <div class="container">
           <div class="row d-flex justify-content-center text-center">
             <div class="col-lg-8">
+              <span class="eyebrow">Selected Work</span>
               <h1>Portfolio</h1>
               <p class="mb-0">I’m Chester Obligado, a designer focused on crafting meaningful web and graphic design experiences. My approach combines creativity with strategy, ensuring every project not only looks good but also communicates effectively. I believe design should be both functional and engaging—helping ideas take shape in ways that connect with people and stand out in the market. </p>
             </div>
@@ -79,267 +86,359 @@
             <li data-filter=".filter-packaging">Packaging</li>
             <li data-filter=".filter-branding">Branding</li>
           </ul><!-- End Portfolio Filters -->
-          
+
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
-          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/PLCC.webp" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/PLCC.webp" class="img-fluid" alt="Philippine LGBT Chamber of Commerce website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Philippine LGBT Chamber of Commerce</p>
-                  <p></p>
-                  <a href="portfolio-plcc.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="https://lgbtchamberph.org/home" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/breastcancersurgeonph.webp" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Breast Cancer Surgeon PH<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <p></p>
-                  <a href="portfolio-bcsph.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://breastcancersurgeonph.com" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-plcc.html" title="View project details" aria-label="View Philippine LGBT Chamber of Commerce project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://lgbtchamberph.org/home" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Philippine LGBT Chamber of Commerce website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Philippine LGBT Chamber of Commerce</h4>
+                    <p>Website</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Grupo Avari.png" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/breastcancersurgeonph.webp" class="img-fluid" alt="Breast Cancer Surgeon PH website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <a href="portfolio-grupoavari.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <p>Grupo AVARI<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="https://grupoavari.com" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-bcsph.html" title="View project details" aria-label="View Breast Cancer Surgeon PH project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://breastcancersurgeonph.com" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Breast Cancer Surgeon PH website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Breast Cancer Surgeon PH</h4>
+                    <p>Website · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Legazpi Eye Center.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Grupo Avari.png" class="img-fluid" alt="Grupo AVARI website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Legazpi Eye Center<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <p></p>
-                  <a href="portfolio-lec.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://legazpieyecenter.com" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-grupoavari.html" title="View project details" aria-label="View Grupo AVARI project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="https://grupoavari.com" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Grupo AVARI website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Grupo AVARI</h4>
+                    <p>Website · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/destonos_thumb.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Legazpi Eye Center.jpg" class="img-fluid" alt="Legazpi Eye Center website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Destonos<br>Collaboration with <a href="http://grupoavari.com" target="_blank">Grupo Avari</a></p>
-                  <p></p>
-                  <a href="portfolio-destonos.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://destonos.com" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/QueRica.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>QueRica Website<br>Collaboration with <a href="http://studiohibang.com">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" target="_blank" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://quericaph.com" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-lec.html" title="View project details" aria-label="View Legazpi Eye Center project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://legazpieyecenter.com" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Legazpi Eye Center website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Legazpi Eye Center</h4>
+                    <p>Website · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Golden Tiger.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/destonos_thumb.jpg" class="img-fluid" alt="Destonos furniture catalog website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Golden Tiger</p>
-                  <p></p>
-                  <a href="portfolio-goldentiger.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="./goldentiger/index.html" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-destonos.html" title="View project details" aria-label="View Destonos project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://destonos.com" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Destonos website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Destonos</h4>
+                    <p>Website · with <a href="http://grupoavari.com" target="_blank" rel="noopener">Grupo AVARI</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Cloudburst & Present.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/QueRica.jpg" class="img-fluid" alt="QueRica Pili Nuts e-commerce website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Cloudburst & Present</p>
-                  <p></p>
-                  <a href="portfolio-cloudburst.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="./cloudburst/index.html" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/FireChill.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Firechill<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-firechill.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://firechill.ph" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://quericaph.com" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit QueRica website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica Website</h4>
+                    <p>Website · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Diskartech x PayMongo.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Golden Tiger.jpg" class="img-fluid" alt="Golden Tiger Unlimited website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Landing Page</h4>
-                  <p>Diskartech x Paymongo</p>
-                  <a href="http://diskartech.ph/paymongo" target="_blank" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-goldentiger.html" title="View project details" aria-label="View Golden Tiger project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="./goldentiger/index.html" target="_blank" rel="noopener" title="Visit archived site" aria-label="Visit archived Golden Tiger website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Golden Tiger</h4>
+                    <p>Website</p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/Cloudburst & Present.jpg" class="img-fluid" alt="Cloudburst &amp; Present Trading website" loading="lazy" decoding="async">
+                <div class="portfolio-info">
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-cloudburst.html" title="View project details" aria-label="View Cloudburst and Present project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="./cloudburst/index.html" target="_blank" rel="noopener" title="Visit archived site" aria-label="Visit archived Cloudburst and Present website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Cloudburst &amp; Present</h4>
+                    <p>Website</p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/FireChill.jpg" class="img-fluid" alt="Firechill performer website" loading="lazy" decoding="async">
+                <div class="portfolio-info">
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-firechill.html" title="View project details" aria-label="View Firechill project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://firechill.ph" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Firechill website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Firechill</h4>
+                    <p>Website · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/Diskartech x PayMongo.jpg" class="img-fluid" alt="Diskartech x PayMongo landing page" loading="lazy" decoding="async">
+                <div class="portfolio-info">
+                  <span class="portfolio-tag">Landing Page</span>
+                  <div class="portfolio-links">
+                    <a href="http://diskartech.ph/paymongo" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Diskartech x PayMongo landing page"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Diskartech x Paymongo</h4>
+                    <p>Landing Page</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/raw-business-card.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/raw-business-card.jpg" class="img-fluid" alt="R.A.W. Unlimited Corporation business card" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Branding</h4>
-                  <p>R.A.W. Unlimited Corporation</p>
-                  <a href="assets/img/portfolio/raw-business-card.jpg" title="R.A.W. Business Card" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-            
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/querica-matcha.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Packaging Design</h4>
-                  <p>QueRica Matcha Box<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Branding</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/raw-business-card.jpg" title="View R.A.W. business card" aria-label="View R.A.W. business card" data-gallery="portfolio-gallery-branding" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>R.A.W. Unlimited Corporation</h4>
+                    <p>Branding</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/querica-asintibuok.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/querica-matcha.jpg" class="img-fluid" alt="QueRica Matcha box packaging" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Packaging Design</h4>
-                  <p>QueRica Asin Tibuok Box<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Packaging Design</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica packaging project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="assets/img/portfolio/querica-matcha.jpg" title="View packaging" aria-label="View QueRica Matcha packaging" data-gallery="portfolio-gallery-packaging" class="glightbox"><i class="bi bi-arrows-fullscreen"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica Matcha Box</h4>
+                    <p>Packaging · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/querica-miso.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/querica-asintibuok.jpg" class="img-fluid" alt="QueRica Asin Tibuok box packaging" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Packaging Design</h4>
-                  <p>QueRica Miso Caramel Box<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Packaging Design</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica packaging project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="assets/img/portfolio/querica-asintibuok.jpg" title="View packaging" aria-label="View QueRica Asin Tibuok packaging" data-gallery="portfolio-gallery-packaging" class="glightbox"><i class="bi bi-arrows-fullscreen"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica Asin Tibuok Box</h4>
+                    <p>Packaging · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/querica-50g-ube.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/querica-miso.jpg" class="img-fluid" alt="QueRica Miso Caramel box packaging" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Packaging Design</h4>
-                  <p>QueRica 50G Canister<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Packaging Design</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica packaging project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="assets/img/portfolio/querica-miso.jpg" title="View packaging" aria-label="View QueRica Miso Caramel packaging" data-gallery="portfolio-gallery-packaging" class="glightbox"><i class="bi bi-arrows-fullscreen"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica Miso Caramel Box</h4>
+                    <p>Packaging · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/querica-sampler.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/querica-50g-ube.jpg" class="img-fluid" alt="QueRica 50G canister packaging" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Packaging Design</h4>
-                  <p>QueRica Sampler Box<br>Collaboration with <a href="http://studiohibang.com" target="_blank">Studio Hibang</a></p>
-                  <a href="portfolio-querica.html" title="More Details" class="preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Packaging Design</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica packaging project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="assets/img/portfolio/querica-50g-ube.jpg" title="View packaging" aria-label="View QueRica 50G canister packaging" data-gallery="portfolio-gallery-packaging" class="glightbox"><i class="bi bi-arrows-fullscreen"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica 50G Canister</h4>
+                    <p>Packaging · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-packaging">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/portfolio/querica-sampler.jpg" class="img-fluid" alt="QueRica sampler box packaging" loading="lazy" decoding="async">
+                <div class="portfolio-info">
+                  <span class="portfolio-tag">Packaging Design</span>
+                  <div class="portfolio-links">
+                    <a href="portfolio-querica.html" title="View project details" aria-label="View QueRica packaging project details"><i class="bi bi-zoom-in"></i></a>
+                    <a href="assets/img/portfolio/querica-sampler.jpg" title="View packaging" aria-label="View QueRica sampler box packaging" data-gallery="portfolio-gallery-packaging" class="glightbox"><i class="bi bi-arrows-fullscreen"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>QueRica Sampler Box</h4>
+                    <p>Packaging · with <a href="http://studiohibang.com" target="_blank" rel="noopener">Studio Hibang</a></p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/BBQ Master Club.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/BBQ Master Club.jpg" class="img-fluid" alt="BBQ Master Club website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>BBQ Master Club</p>
-                  <a href="assets/img/portfolio/BBQ Master Club.jpg" title="BBQ Master Club" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/BBQ Master Club.jpg" title="View BBQ Master Club" aria-label="View BBQ Master Club" data-gallery="portfolio-gallery-website" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>BBQ Master Club</h4>
+                    <p>Website</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/260 Inc.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/260 Inc.jpg" class="img-fluid" alt="260 Inc. website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>260 Inc.</p>
-                  <a href="assets/img/portfolio/260 Inc.jpg" title="260 Inc." data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/260 Inc.jpg" title="View 260 Inc." aria-label="View 260 Inc." data-gallery="portfolio-gallery-website" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>260 Inc.</h4>
+                    <p>Website</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Suplado Shirts.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Suplado Shirts.jpg" class="img-fluid" alt="Suplado Shirts website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Suplado Shirts</p>
-                  <a href="assets/img/portfolio/Suplado Shirts.jpg" title="Suplado Shirts" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Suplado Shirts.jpg" title="View Suplado Shirts" aria-label="View Suplado Shirts" data-gallery="portfolio-gallery-website" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Suplado Shirts</h4>
+                    <p>Website</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-website">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Veritas Catholic School.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Veritas Catholic School.jpg" class="img-fluid" alt="Veritas Catholic School website" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Website</h4>
-                  <p>Veritas Catholic School</p>
-                  <a href="assets/img/portfolio/Veritas Catholic School.jpg" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="http://veritasschool.edu.ph" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Website</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Veritas Catholic School.jpg" title="View Veritas Catholic School" aria-label="View Veritas Catholic School" data-gallery="portfolio-gallery-website" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                    <a href="http://veritasschool.edu.ph" target="_blank" rel="noopener" title="Visit live site" aria-label="Visit Veritas Catholic School website"><i class="bi bi-link-45deg"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Veritas Catholic School</h4>
+                    <p>Website</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
               <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/Katsuyasu Thumbnail.png" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/Katsuyasu Thumbnail.png" class="img-fluid" alt="Katsuyasu branding" loading="lazy" decoding="async">
                 <div class="portfolio-info">
-                  <h4>Branding</h4>
-                  <p>Katsuyasu</p>
-                  <a href="assets/img/portfolio/Katsuyasu Thumbnail.png" title="Katsuyasu" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="#" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <span class="portfolio-tag">Branding</span>
+                  <div class="portfolio-links">
+                    <a href="assets/img/portfolio/Katsuyasu Thumbnail.png" title="View Katsuyasu" aria-label="View Katsuyasu branding" data-gallery="portfolio-gallery-branding" class="glightbox"><i class="bi bi-zoom-in"></i></a>
+                  </div>
+                  <div class="portfolio-meta">
+                    <h4>Katsuyasu</h4>
+                    <p>Branding</p>
+                  </div>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
-
-
 
           </div><!-- End Portfolio Container -->
 
@@ -353,34 +452,36 @@
 
   <footer id="footer" class="footer dark-background">
     <div class="container">
-      <div class="container">
-        <div class="copyright">
-          <span>2026</span> <strong class="px-1 sitename">Chester Obligado</strong>
-        </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="mailto:chesterobligado@gmail.com" aria-label="Email Chester Obligado"><i class="bi bi-envelope"></i></a>
+        <a href="tel:+639277241852" aria-label="Call Chester Obligado"><i class="bi bi-telephone"></i></a>
+      </div>
+      <div class="copyright">
+        <span data-year>2026</span> <strong class="px-1 sitename">Chester Obligado</strong>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll back to top"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
-  <div id="preloader"></div>
+  <div id="preloader" aria-hidden="true"></div>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
 
 </body>
 

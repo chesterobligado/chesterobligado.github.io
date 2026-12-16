@@ -5,53 +5,57 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>About - Chester Obligado</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <meta name="description" content="About Chester Obligado - graphic designer and web developer based in Metro Manila, Philippines.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="About - Chester Obligado">
+  <meta property="og:description" content="Graphic designer and web developer based in Metro Manila, Philippines.">
+  <meta property="og:image" content="assets/img/T02E53M979Q-U02K3U72CEQ-68db42489160-512.jfif">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <!-- Fonts (self-hosted) -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
 </head>
 
 <body class="about-page">
+
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
         <h1 class="sitename">Chester Obligado</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Portfolio</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html" class="active">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list" role="button" tabindex="0" aria-label="Toggle navigation menu"></i>
       </nav>
 
     </div>
   </header>
 
-  <main class="main">
+  <main class="main" id="main">
 
     <!-- Page Title -->
     <div class="page-title" data-aos="fade">
@@ -59,20 +63,24 @@
         <div class="container">
           <div class="row d-flex justify-content-center text-center">
             <div class="col-lg-8">
+              <span class="eyebrow">The Person Behind The Work</span>
               <h1>About</h1>
+            </div>
           </div>
         </div>
       </div>
-<!-- End Page Title -->
+    </div><!-- End Page Title -->
 
     <!-- About Section -->
     <section id="about" class="about section">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4 justify-content-center">
+        <div class="row gy-4 justify-content-center align-items-center">
           <div class="col-lg-4">
-            <img src="assets/img/T02E53M979Q-U02K3U72CEQ-68db42489160-512.jfif" class="img-fluid" alt="">
+            <div class="about-photo">
+              <img src="assets/img/T02E53M979Q-U02K3U72CEQ-68db42489160-512.jfif" class="img-fluid" alt="Portrait of Chester Obligado">
+            </div>
           </div>
           <div class="col-lg-8 content">
             <h2>Graphic Designer &amp; Web Developer.</h2>
@@ -88,21 +96,24 @@
                 </ul>
               </div>
             </div>
+            <div class="d-flex flex-wrap gap-3 mt-3">
+              <a href="contact.html" class="btn-accent">Let's work together <i class="bi bi-arrow-right"></i></a>
+              <a href="index.html" class="btn-ghost">View portfolio</a>
+            </div>
           </div>
         </div>
 
       </div>
 
     </section><!-- /About Section -->
-<!-- /Skills Section -->
 
-    <!-- Interests Section -->
+    <!-- Skills Section -->
     <section id="interests" class="interests section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Skills</h2>
-        <div><span>I</span> <span class="description-title">know</span></div>
+        <div><span>What I</span> <span class="description-title">know</span></div>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -111,67 +122,61 @@
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="100">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Web Design</a></h3>
+              <h3>Web Design</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="200">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">WordPress</a></h3>
+              <h3>WordPress</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Elementor Pro</a></h3>
+              <h3>Elementor Pro</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="400">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Shopify</a></h3>
+              <h3>Shopify</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="500">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Packaging Design</a></h3>
+              <h3>Packaging Design</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="600">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Visual Branding</a></h3>
+              <h3>Visual Branding</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="700">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Business Cards</a></h3>
+              <h3>Business Cards</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="800">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Company Profiles</a></h3>
+              <h3>Company Profiles</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="900">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Brochure Design</a></h3>
+              <h3>Brochure Design</h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="1000">
             <div class="features-item">
-              <h3><a href="" class="stretched-link">Packaging Design</a></h3>
-            </div>
-          </div><!-- End Feature Item -->
-
-          <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="1100">
-            <div class="features-item">
-              <h3><a href="" class="stretched-link">Desktop Publishing</a></h3>
+              <h3>Desktop Publishing</h3>
             </div>
           </div><!-- End Feature Item -->
 
@@ -179,40 +184,54 @@
 
       </div>
 
-    </section><!-- /Interests Section -->
+    </section><!-- /Skills Section -->
+
+    <!-- CTA Section -->
+    <section class="cta-band">
+      <div class="container" data-aos="fade-up">
+        <div class="cta-inner">
+          <div>
+            <h2>Have a project in mind?</h2>
+            <p>Let's build something that connects with people and stands out.</p>
+          </div>
+          <a href="contact.html" class="btn-accent">Get in touch <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
 
   </main>
 
   <footer id="footer" class="footer dark-background">
     <div class="container">
-      <div class="container">
-        <div class="copyright">
-          <span>2026</span> <strong class="px-1 sitename">Chester Obligado</strong>
-        </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="mailto:chesterobligado@gmail.com" aria-label="Email Chester Obligado"><i class="bi bi-envelope"></i></a>
+        <a href="tel:+639277241852" aria-label="Call Chester Obligado"><i class="bi bi-telephone"></i></a>
+      </div>
+      <div class="copyright">
+        <span data-year>2026</span> <strong class="px-1 sitename">Chester Obligado</strong>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll back to top"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
-  <div id="preloader"></div>
+  <div id="preloader" aria-hidden="true"></div>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js"></script>
 
 </body>
 
